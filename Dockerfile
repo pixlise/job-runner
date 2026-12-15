@@ -1,6 +1,6 @@
 FROM golang:1.25-alpine AS builder
 
-RUN apk add --no-cache build-base
+RUN apk add --no-cache build-base vips-dev pkgconf
 
 COPY ./runner /build
 ENV CGO_ENABLED=1
