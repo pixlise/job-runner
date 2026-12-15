@@ -6,10 +6,10 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/pixlise/core/v4/api/job/jobrunner"
-	"github.com/pixlise/core/v4/api/services"
-	"github.com/pixlise/core/v4/core/awsutil"
-	"github.com/pixlise/core/v4/core/fileaccess"
+	"github.com/pixlise/core/v5/api/job/jobrunner"
+	"github.com/pixlise/core/v5/api/services"
+	"github.com/pixlise/core/v5/core/awsutil"
+	"github.com/pixlise/core/v5/core/fileaccess"
 )
 
 func main() {
