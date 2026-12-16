@@ -2,7 +2,7 @@ module github.com/pixlise/job-runner
 
 go 1.25.0
 
-require github.com/pixlise/core/v5 v5.12.1
+require github.com/pixlise/core/v5 v5.14.1
 
 require (
 	github.com/PuerkitoBio/rehttp v1.1.0 // indirect

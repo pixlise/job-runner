@@ -41,6 +41,9 @@ func main() {
 
 	err = jobrunner.RunJob(bucket, jobPath, uint(nodeIdx), remoteFS, nil)
 	if err != nil {
+		fmt.Printf("RunJob error: %v\n", err)
+		os.Stdout.Sync()
+
 		log.Fatalln(err)
 	}
 
